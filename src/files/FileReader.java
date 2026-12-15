@@ -1,4 +1,4 @@
-package arquivos;
+package files;
 
 import java.io.BufferedReader;
 import java.io.IOException;
